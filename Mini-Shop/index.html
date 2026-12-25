@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniShop | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Mini<span>Shop</span></a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="cart.html">Cart <span class="cart-count" id="cartCount">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">A little shop for everyday needs</p>
+        <h1>Find something<br><span>you’ll love.</span></h1>
+        <p class="hero-copy">A beginner-friendly shopping website built with HTML, CSS, JavaScript and Local Storage.</p>
+        <a class="button button-light" href="#products">Explore products</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-circle"></div><div class="hero-bag">🛍️</div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Our collection</p>
+          <h2>Shop products</h2>
+        </div>
+        <p class="muted" id="resultCount"></p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+        </label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="All">All categories</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Home">Home</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state hidden" id="emptyProducts">No products found. Try another search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">MiniShop · Learning project · HTML, CSS & JavaScript</footer>
+</body>
+</html>

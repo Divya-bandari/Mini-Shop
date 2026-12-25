@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniShop | Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/cart.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Mini<span>Shop</span></a>
+    <nav><a href="index.html">Home</a><a class="active" href="cart.html">Cart <span class="cart-count" id="cartCount">0</span></a></nav>
+  </header>
+
+  <main class="container page-main">
+    <p class="eyebrow">Your selections</p>
+    <h1 class="page-title">Shopping cart</h1>
+    <div class="cart-layout">
+      <section id="cartItems" class="cart-items"></section>
+      <aside class="summary-card">
+        <h2>Order summary</h2>
+        <div class="summary-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+        <div class="summary-line"><span>Delivery</span><strong class="free">FREE</strong></div>
+        <div class="summary-total"><span>Total</span><strong id="total">₹0</strong></div>
+        <a class="button button-primary full-width" id="checkoutLink" href="checkout.html">Proceed to checkout</a>
+        <a class="continue-link" href="index.html">← Continue shopping</a>
+      </aside>
+    </div>
+    <div class="empty-cart hidden" id="emptyCart">
+      <div class="empty-icon">🛒</div>
+      <h2>Your cart is empty</h2>
+      <p class="muted">Add a few products and they’ll appear here.</p>
+      <a class="button button-primary" href="index.html">Browse products</a>
+    </div>
+  </main>
+  <footer class="site-footer">MiniShop · Learning project · HTML, CSS & JavaScript</footer>
+</body>
+</html>

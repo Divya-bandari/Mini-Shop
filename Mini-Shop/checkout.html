@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniShop | Checkout</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/checkout.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Mini<span>Shop</span></a>
+    <nav><a href="index.html">Home</a><a href="cart.html">Cart <span class="cart-count" id="cartCount">0</span></a></nav>
+  </header>
+
+  <main class="container page-main narrow">
+    <p class="eyebrow">Almost there</p>
+    <h1 class="page-title">Checkout</h1>
+    <div class="checkout-layout">
+      <form class="form-card" id="checkoutForm">
+        <h2>Delivery details</h2>
+        <label>Full name<input type="text" id="customerName" required placeholder="Enter your name"></label>
+        <label>Phone number<input type="tel" id="phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></label>
+        <label>Delivery address<textarea id="address" rows="4" required placeholder="House number, street, area, city"></textarea></label>
+        <button class="button button-primary full-width" type="submit">Place demo order</button>
+        <p class="form-note">Demo only: this project does not collect payments or send orders to a server.</p>
+      </form>
+      <aside class="summary-card">
+        <h2>Your order</h2>
+        <div id="checkoutItems"></div>
+        <div class="summary-total"><span>Total</span><strong id="checkoutTotal">₹0</strong></div>
+      </aside>
+    </div>
+    <div class="success-card hidden" id="orderSuccess" role="status">
+      <div class="success-icon">✓</div>
+      <h2>Order placed successfully!</h2>
+      <p id="successMessage"></p>
+      <p class="muted">This is a demonstration. No real order or payment was processed.</p>
+      <a class="button button-primary" href="index.html">Back to shop</a>
+    </div>
+  </main>
+  <footer class="site-footer">MiniShop · Learning project · HTML, CSS & JavaScript</footer>
+</body>
+</html>
